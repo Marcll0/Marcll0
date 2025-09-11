@@ -8,7 +8,7 @@ Bem-vindo ao meu portfólio! Aqui compartilho projetos de **Power BI**, **Python
 1. **Dados sobre vendas de café**  
    - 📌 Descrição: análise de vendas por região, produto e canal.  
    - 📊 Ferramentas: Power BI, Excel.  
-   - 🔗 [Repositório no GitHub]([[link_projeto_github](https://github.com/Marcll0/POWER-BI)](https://github.com/Marcll0/POWER-BI/blob/main/Vendas%20de%20Caf%C3%A9.pdf))  
+   - 🔗 [Repositório no GitHub](https://github.com/Marcll0/POWER-BI/blob/main/Vendas%20de%20Caf%C3%A9.pdf)  
 
 2. **[RH – Absenteísmo e Rotatividade](link_do_dashboard)**  
    - 📌 Descrição: KPIs de RH para entender comportamento dos colaboradores.  
