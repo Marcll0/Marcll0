@@ -37,4 +37,4 @@ Bem-vindo ao meu portfólio! Aqui compartilho projetos de **Power BI**, **Python
 📊 Experiência em **Power BI, Python, SQL, modelagem estatística e dashboards**  
 🏆 Vencedor do desafio ENCE Censo 2022 – SEMIC 
 
-📫 Contato: [LinkedIn](link_linkedin) | [GitHub](link_github) | [Email](mailto:seuemail@exemplo.com)
+📫 Contato: [LinkedIn]([link_linkedin](https://www.linkedin.com/in/marcello-rocha-j%C3%BAnior-8a4337191/)) | [Email](mailto:seuemail@exemplo.com)
