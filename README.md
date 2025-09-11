@@ -5,17 +5,15 @@ Bem-vindo ao meu portfólio! Aqui compartilho projetos de **Power BI**, **Python
 ---
 
 ## 🔹 Projetos em Power BI
-1. **[Análise de Vendas – Dashboard Interativo](link_do_dashboard)**  
+1. **Dados sobre vendas de café**  
    - 📌 Descrição: análise de vendas por região, produto e canal.  
    - 📊 Ferramentas: Power BI, Excel.  
-   - 🔗 [Repositório no GitHub](link_projeto_github)  
+   - 🔗 [Repositório no GitHub]([[link_projeto_github](https://github.com/Marcll0/POWER-BI)](https://github.com/Marcll0/POWER-BI/blob/main/Vendas%20de%20Caf%C3%A9.pdf))  
 
 2. **[RH – Absenteísmo e Rotatividade](link_do_dashboard)**  
    - 📌 Descrição: KPIs de RH para entender comportamento dos colaboradores.  
    - 📊 Ferramentas: Power BI, SQL.  
    - 🔗 [Repositório no GitHub](link_projeto_github)  
-
-*(repita até 50, agrupando por tema se preferir)*  
 
 ---
 
@@ -30,13 +28,13 @@ Bem-vindo ao meu portfólio! Aqui compartilho projetos de **Power BI**, **Python
    - 🐍 Ferramentas: Python, Statsmodels, Prophet.  
    - 🔗 [Notebook no GitHub](link)  
 
-*(repita até 50, separando em categorias como Machine Learning, ETL, Web Scraping, etc.)*  
 
 ---
 
 ## 🔹 Sobre Mim
 🎓 Estatístico pela **ENCE**  
+🎓 PÓS-graduação em Ciências de dados e IA. 
 📊 Experiência em **Power BI, Python, SQL, modelagem estatística e dashboards**  
-🏆 Vencedor do desafio ENCE Censo 2022 – SEMIC  
+🏆 Vencedor do desafio ENCE Censo 2022 – SEMIC 
 
 📫 Contato: [LinkedIn](link_linkedin) | [GitHub](link_github) | [Email](mailto:seuemail@exemplo.com)
