@@ -13,7 +13,7 @@ Bem-vindo ao meu portfólio! Aqui compartilho projetos de **Power BI**, **Python
 2. **Premier League temporada 23/24**  
    - 📌 Descrição: Estatísticas sobre a temporada. 
    - 📊 Ferramentas: Power BI e Python. 
-   - 🔗 [Repositório no GitHub]([link_projeto_github](https://github.com/Marcll0/POWER-BI/blob/main/Temporada%2020232024.pdf))  
+   - 🔗 [Repositório no GitHub](https://github.com/Marcll0/POWER-BI/blob/main/Temporada%2020232024.pdf)  
 
 ---
 
