@@ -18,10 +18,10 @@ Bem-vindo ao meu portfólio! Aqui compartilho projetos de **Power BI**, **Python
 ---
 
 ## 🔹 Projetos em Python & SQL
-1. **[ETL de Dados de Vendas](link_projeto_github)**  
-   - 📌 Descrição: pipeline para limpar, transformar e carregar dados de vendas.  
-   - 🐍 Ferramentas: Python (Pandas, SQLAlchemy), SQL Server.  
-   - 🔗 [Notebook no GitHub](link)  
+1. **Dados da Premier League**  
+   - 📌 Descrição: pipeline para limpar, transformar e carregar dados de futebol.  
+   - 🐍 Ferramentas: Python (Pandas, SQLAlchemy). 
+   - 🔗 [Notebook no GitHub]([link](https://github.com/Marcll0/Python/blob/main/PremierLeague23_24.ipynb))  
 
 2. **[Análise de Séries Temporais – Previsão de Demanda](link_projeto_github)**  
    - 📌 Descrição: modelo de previsão de demanda usando ARIMA e Prophet.  
