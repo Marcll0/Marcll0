@@ -26,7 +26,7 @@ Bem-vindo ao meu portfólio! Aqui compartilho projetos de **Power BI**, **Python
 2. **Modelo de regressão para estudo de Depressão**  
    - 📌 Descrição: modelo de classificação para identificar casos de depressão e principais fatores.  
    - 🐍 Ferramentas: Python, Statsmodels.
-   - 🔗 [Notebook no GitHub](Depressao.ipynb)  
+   - 🔗 [Notebook no GitHub](https://github.com/Marcll0/Python/blob/main/Depressao.ipynb)  
 
 
 ---
